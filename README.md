@@ -20,6 +20,8 @@ Free practice for the **Australian citizenship test**, written only from the off
 |---|---|---|
 | <img src="docs/screenshots/home.png" width="250" alt="Home screen with a For you card: readiness, weak topic and suggested mock test"> | <img src="docs/screenshots/practice.png" width="250" alt="Practice question answered wrong, with the explanation and the booklet page"> | <img src="docs/screenshots/result.png" width="250" alt="Mock test result with score by part and topics to review"> |
 
+**Updated December 2026** · checked weekly against the official booklet and test rules.
+
 ## What you get
 
 - **478 practice questions** over the 4 testable parts of the booklet, including **118 on Australian values**.
