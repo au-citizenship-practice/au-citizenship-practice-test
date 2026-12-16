@@ -1,0 +1,42 @@
+name: Something does not work
+description: The app crashes, a button does nothing, progress is lost, it does not work offline…
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open the mock test
+        2. Answer question 3
+        3. …
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser / app
+      placeholder: "e.g. iPhone 13, Safari · Samsung A54, Chrome · Windows laptop, Edge"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Which version?
+      options:
+        - Website
+        - Website installed to home screen
+        - Downloaded file (offline HTML)
+        - Android app
+        - iPhone app
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Drag an image here. Please hide any personal details first.

@@ -1,0 +1,46 @@
+name: Problem with a question
+description: A wrong answer, unclear wording, a typo, or something out of date.
+title: "Question: "
+labels: ["question-content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Every report is checked against the official booklet *Our Common Bond*.
+        Please do not include personal details (name, visa or application numbers).
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Copy the question text. If you used "Report a problem" in the app, paste the whole report here.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The answer may be wrong
+        - The question is unclear
+        - Typo or spelling
+        - Out of date
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should it say instead, and why?
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Booklet page (if you know it)
+      placeholder: "e.g. page 22"
+  - type: input
+    id: version
+    attributes:
+      label: App version (if shown)
+      placeholder: "e.g. 0.1.0"

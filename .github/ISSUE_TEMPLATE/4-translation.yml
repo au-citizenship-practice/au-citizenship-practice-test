@@ -1,0 +1,32 @@
+name: Translation help or problem
+description: Offer to translate explanations into your language, or report a translation mistake.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The citizenship test is in English, so questions stay in English. Translations are for the **explanations** only.
+        Where possible we use the words of the official booklet translation in your language.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: "e.g. Burmese, Nepali, Vietnamese, Arabic"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - I can help translate
+        - A translation mistake
+        - Please add my language
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a mistake, copy the current text and your suggested wording.
