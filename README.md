@@ -22,8 +22,8 @@ Free practice for the **Australian citizenship test**, written only from the off
 
 ## What you get
 
-- **371 practice questions** over the 4 testable parts of the booklet, including **78 on Australian values**.
-- **54 numbered mock tests** you can retake, plus random tests and a suggested test built from your weak topics.
+- **438 practice questions** over the 4 testable parts of the booklet, including **78 on Australian values**.
+- **68 numbered mock tests** you can retake, plus random tests and a suggested test built from your weak topics.
 - **Mock test in the real format:** 20 questions, 45 minutes, pass mark 75% **and** every values question right.
 - **Explanations with the booklet's own words** and page number, so you learn the reason, not only the answer.
 - **For you:** your weak topics, questions to review again (spaced review), and a *suggested mock test* built around them.
